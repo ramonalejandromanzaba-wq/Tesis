@@ -5,7 +5,13 @@ Trabajo de Integración Curricular (Ingeniería en Tecnologías de la Informaci�
 - **Autor:** Ramón Alejandro Manzaba Castro (con tilde en todo el documento) · **Tutora:** María Cristina Jiménez Hernández, MSc. · **Año:** 2026
 - **Repo:** https://github.com/ramonalejandromanzaba-wq/Tesis (rama `main`; la retroalimentación v2 se fusionó en `main` con el PR #5 el 16-11-2026 y las ramas de trabajo se borraron; tag `v2-antes-retro` = estado previo)
 
-## ENFOQUE DE ANÁLISIS COMPARADO (2026-11-26, `uploads/prompt_enfoque_comparado.md`) — PREVALECE SOBRE TODAS LAS SECCIONES SIGUIENTES
+## TESIS SOLO DE DISEÑO (2026-12-14, `uploads/prompt_tesis_solo_diseno.md`) — PREVALECE SOBRE TODAS LAS SECCIONES SIGUIENTES
+- **Decisión de la tutora:** sin fase de validación. Se eliminaron el panel Delphi de validación, la V de Aiken, el coeficiente K, IV06–IV09, la §3.8 anterior, la §4.3 de resultados Delphi y los Anexos H (validación) e I (expertos). Rama `sin-validacion` (sin commit; el autor decide); respaldo en `_respaldo_antes_sin_validacion/` (en `.gitignore`) y tag `v4-antes-sin-validacion`.
+- **OE4 nuevo:** elaborar las herramientas de aplicación (plantilla, catálogo de escenarios y guía). Tipo: documental, comparativa y propositiva. §3.8 = criterios de completitud **CD01–CD05** (`sec:completitud`); §4.3 = Herramientas de aplicación (`sec:herramientas`, con pruebas técnicas y `tab:res_completitud`).
+- **El Delphi de ESTIMACIÓN se conserva** (expertos de la propia institución + Brier: §4.2.3, hojas Delphi/Brier, Anexos I.9–I.10). Nunca decir que valida la metodología.
+- Anexos: A–G igual; **H = plantilla** (`anx:plantilla_matriz`), **I = guía** (`anx:guia_aplicacion`). Ecuaciones: 1 Brier, 2 ponderación, 3 impacto ajustado. `referencias.bib`: 157 entradas. PDF: 162 páginas.
+
+## ENFOQUE DE ANÁLISIS COMPARADO (2026-11-26, `uploads/prompt_enfoque_comparado.md`) — superado en validación y OE4 por la sección anterior
 - **Aprobado por la tutora el 26-11-2026** (cambio de enfoque, OE1–OE4 y estructura). Rama `enfoque-comparado`; respaldo previo en el tag `v3-antes-comparado`. Detalle en `CAMBIOS.md`; pendientes en `PENDIENTES.md`.
 - **El título y el objetivo general no cambian.** El enfoque cuantitativo-correlacional (encuesta, censo, hipótesis, estadística) **se eliminó**: la tesis es **cualitativa, documental y comparativa**, con el método del **derecho comparado funcional** y validación **Delphi** (V de Aiken ≥ 0,80, mediana ≥ 4, K de competencia, consenso RIC ≤ 1 y ≥ 70 %).
 - **Marcos comparados:** Ecuador (LOPDP, referente central) frente a UE (RGPD), EE. UU. (FERPA + COPPA), Brasil (LGPD), Colombia (Ley 1581) y Chile (Ley 21.719). **13 dimensiones D1–D13** (Tabla `tab:dimensiones`); reglas: convergente = ≥ 4 de 6 marcos (mínimo), divergente = ≤ 3 (opcional), brecha de la LOPDP, buena práctica adoptable sin reforma.

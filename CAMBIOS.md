@@ -1,3 +1,16 @@
+# TESIS SOLO DE DISEÑO (2026-12-14, `uploads/prompt_tesis_solo_diseno.md`, rama `sin-validacion`)
+
+Decisión de la tutora (14-12-2026): la tesis no tiene fase de validación; su producto es el diseño de la metodología. Respaldo: carpeta `_respaldo_antes_sin_validacion/` (ignorada por git) y tag `v4-antes-sin-validacion`. Título y objetivo general sin cambios.
+- **OE4 nuevo:** «Elaborar las herramientas de aplicación de la metodología (plantilla, catálogo de escenarios y guía)». Actualizado en 1.4, preguntas directrices, alcance, Tablas 17 y 19, cronograma, Cap. IV y Cap. V.
+- **Cap. III:** tipo documental, comparativo y propositivo; Técnica 3 = diseño y trazabilidad normativa; rigor: «coherencia del diseño» en lugar de credibilidad; §3.8 «Criterios de completitud del diseño» (CD01–CD05, `tab:criterios_completitud`, label `sec:completitud`) en lugar de la validación Delphi; ética con cuatro compromisos; cronograma, Figura 2 y puntos de control redistribuidos; justificación técnica con «alcance propositivo».
+- **Cap. IV:** §4.3 «Herramientas de aplicación (OE4)» (`sec:herramientas`): plantilla, matriz de escenarios, guía, pruebas técnicas (movidas desde 4.2) y estado de CD01–CD05 (`tab:res_completitud`). Eliminadas las Tablas de indicadores y resultados de validación, panel, rondas, V de Aiken y ajustes.
+- **Se conserva el Delphi de estimación** (uso B): §4.2.3, Ecuaciones de Brier y ponderación (ahora 1 y 2), hojas Delphi y Brier, Anexos I.9 e I.10.
+- **Anexos:** eliminados H (validación) e I (expertos); la plantilla pasa a H y la guía a I.
+- **Bibliografía:** eliminadas `cabero2013competencia` y `aiken1985three` (157 entradas). `okoli2004delphi` se cita en 4.2.3 y `kendall1939rankings` en I.9.
+- PDF: 162 páginas (antes 167), 0 errores, 0 referencias indefinidas.
+
+---
+
 # FASE 2 — MATRICES Y SÍNTESIS (2026-11-26, rama `fase2-matrices`)
 
 - **Anexo B:** las 13 matrices sin celdas «---»: 134 celdas nuevas, cada una con su artículo, leídas en los textos oficiales (BOE/DOUE, Planalto, Secretaría del Senado, Función Pública, Diario Oficial de Chile, LII para 34 CFR 99). «No se halló» marca lo buscado y no encontrado a la fecha de corte.
