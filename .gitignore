@@ -36,6 +36,3 @@ analisis/datos/jueces/
 # Enfoque cuantitativo descartado: cachés y salidas simuladas
 descartado/enfoque_cuantitativo/analisis/__pycache__/
 descartado/enfoque_cuantitativo/analisis/salida_simulada/
-
-# Respaldo local previo a quitar la validación (14-12-2026)
-_respaldo_antes_sin_validacion/
