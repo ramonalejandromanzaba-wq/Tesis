@@ -164,7 +164,7 @@ Los seis casos de prueba se ejecutaron sobre la versión de la plantilla de octu
 \subsection{Criterios de Completitud del Diseño}
 \label{sec:res_completitud}
 
-La Tabla~\ref{tab:res_completitud} informa el estado de los criterios de completitud de la Tabla~\ref{tab:criterios_completitud}. Cada valor procede de evidencia presentada en este documento: los requisitos funcionales de la Tabla~\ref{tab:rf} y su atención en el diseño (Sección~\ref{sec:diseno_solucion}), la evaluación de las fórmulas y los casos de prueba de la Sección~\ref{sec:pruebas_tecnicas}, la trazabilidad de los escenarios de la Tabla~\ref{tab:plan_tratamiento} y el traslado de las trece dimensiones a la metodología de la Tabla~\ref{tab:elementos_metodologia}.
+La Tabla~\ref{tab:res_completitud} informa el estado de los criterios de completitud de la Tabla~\ref{tab:criterios_completitud}. A la fecha de corte se informan los criterios que ya cuentan con evidencia: CD02 y CD03, con la evaluación de las fórmulas y los casos de prueba de la Sección~\ref{sec:pruebas_tecnicas}. CD01, CD04 y CD05 se verifican al cerrar el diseño de la metodología y de sus herramientas, en los puntos de control~3 y~4 (Tabla~\ref{tab:control_tutora}), y se presentan con un guion largo (---).
 
 \begin{table}[htbp]
   \centering
@@ -176,17 +176,20 @@ La Tabla~\ref{tab:res_completitud} informa el estado de los criterios de complet
     \hline
     \textbf{ID} & \textbf{Criterio} & \textbf{Meta} & \textbf{Resultado} & \textbf{¿Cumple?} \\
     \hline
-    CD01 & Requisitos funcionales atendidos por el diseño & 100\,\% & 13/13 (100\,\%) & Sí \\ \hline
+    CD01 & Requisitos funcionales atendidos por el diseño & 100\,\% & --- & --- \\ \hline
     CD02 & Fórmulas de la plantilla sin error & 100\,\% & 1\,150/1\,150 en cada libro (100\,\%) & Sí \\ \hline
     CD03 & Casos de prueba de las reglas de decisión superados & 100\,\% & 6/6 (100\,\%) & Sí \\ \hline
-    CD04 & Escenarios con trazabilidad completa & 100\,\% & 15/15 (100\,\%) & Sí \\ \hline
-    CD05 & Dimensiones con al menos un elemento trasladado a la metodología & 100\,\% & 13/13 (100\,\%) & Sí \\ \hline
+    CD04 & Escenarios con trazabilidad completa & 100\,\% & --- & --- \\ \hline
+    CD05 & Dimensiones con al menos un elemento trasladado a la metodología & 100\,\% & --- & --- \\ \hline
   \end{tabularx}
+  \par\vspace{2pt}
   \raggedright
+  \textit{Nota:} --- indica un valor no disponible a la fecha de corte.
+  \par\vspace{2pt}
   \elaboradopor{Ramón Alejandro Manzaba Castro}
-  \fuente{Secciones~\ref{sec:requisitos_guia}, \ref{sec:escenarios_sectoriales} y~\ref{sec:pruebas_tecnicas}; Tabla~\ref{tab:elementos_metodologia}}
+  \fuente{Sección~\ref{sec:pruebas_tecnicas}}
 \end{table}
 
 \section{Síntesis de Resultados}
 
-A la fecha de corte, el capítulo permite afirmar con evidencia tres resultados. Primero, el análisis comparado identifica trece elementos mínimos, todos con base en la LOPDP, y doce opcionales, y muestra que las brechas de la ley ecuatoriana no impiden cumplirla y tienen buenas prácticas adoptables sin reforma (Sección~\ref{sec:res_comparado}). Segundo, la metodología está completamente especificada ---seis fases, veintitrés pasos, una lista de verificación que cubre los diecisiete numerales del artículo~12, escalas, reglas de decisión y de aceptación, quince escenarios trazables a la ley y procedimientos de evaluación de impacto y de respuesta--- (Sección~\ref{sec:metodologia_propuesta}). Tercero, sus herramientas de aplicación están construidas y su plantilla calcula lo que el diseño establece, con 1\,150 fórmulas sin errores y seis casos de prueba superados, de modo que los cinco criterios de completitud del diseño se cumplen (Sección~\ref{sec:herramientas}). Lo que el capítulo no afirma es que la metodología haya reducido el riesgo de una universidad concreta: esa evaluación exige aplicarla en una institución y queda fuera del alcance de este trabajo.
+A la fecha de corte, el capítulo permite afirmar con evidencia tres resultados. Primero, el análisis comparado identifica trece elementos mínimos, todos con base en la LOPDP, y doce opcionales, y muestra que las brechas de la ley ecuatoriana no impiden cumplirla y tienen buenas prácticas adoptables sin reforma (Sección~\ref{sec:res_comparado}). Segundo, la metodología está completamente especificada ---seis fases, veintitrés pasos, una lista de verificación que cubre los diecisiete numerales del artículo~12, escalas, reglas de decisión y de aceptación, quince escenarios trazables a la ley y procedimientos de evaluación de impacto y de respuesta--- (Sección~\ref{sec:metodologia_propuesta}). Tercero, sus herramientas de aplicación están construidas y su plantilla calcula lo que el diseño establece, con 1\,150 fórmulas sin errores y seis casos de prueba superados, con lo que se cumplen los criterios de completitud CD02 y CD03; los demás se verifican al cerrar el diseño (Sección~\ref{sec:herramientas}). Lo que el capítulo no afirma es que la metodología haya reducido el riesgo de una universidad concreta: esa evaluación exige aplicarla en una institución y queda fuera del alcance de este trabajo.
