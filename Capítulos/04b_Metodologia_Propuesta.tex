@@ -1,4 +1,4 @@
-La metodología es el producto del trabajo. Esta sección la presenta tal como resulta del análisis comparado: sus requisitos, sus fases y pasos, sus herramientas de diagnóstico, su modelo de estimación y sus reglas de decisión, su catálogo de escenarios y sus procedimientos. Cada fase se vincula con la obligación de la LOPDP que atiende y con el referente internacional del que se toma la buena práctica; los elementos que dependan de la síntesis comparada se ajustarán con los resultados de la Sección~\ref{sec:res_comparado} y con las observaciones del panel Delphi (Sección~\ref{sec:res_delphi}).
+La metodología es el producto del trabajo. Esta sección la presenta tal como resulta del análisis comparado: sus requisitos, sus fases y pasos, sus herramientas de diagnóstico, su modelo de estimación y sus reglas de decisión, su catálogo de escenarios y sus procedimientos. Cada fase se vincula con la obligación de la LOPDP que atiende y con el referente internacional del que se toma la buena práctica; los elementos que dependan de la síntesis comparada se ajustan con los resultados de la Sección~\ref{sec:res_comparado}.
 
 \subsection{Descripción de la Propuesta}
 \label{sec:descripcion_propuesta}
@@ -8,12 +8,12 @@ La propuesta es una \textbf{metodología de diagnóstico y gestión de riesgos e
 \begin{enumerate}
   \item \textbf{Documento metodológico}: fases P y 0 a 4, escalas, tabla de decisión, criterios de aceptación y procedimiento de respuesta a vulneraciones (esta sección).
   \item \textbf{Herramientas de diagnóstico}: el perfil institucional (Anexo~\ref{anx:perfil}), la lista de verificación de requisitos (Tabla~\ref{tab:lista_verificacion}), la escala de madurez (Anexo~\ref{anx:madurez}), la tabla de finalidades y bases de legitimación (Anexo~\ref{anx:finalidad_base}) y la lista de supuestos de evaluación de impacto obligatoria (Anexo~\ref{anx:eipd}).
-  \item \textbf{Plantilla reutilizable de matriz de riesgos}: archivo \path{matriz/Plantilla_Matriz_Riesgos_LOPDP.xlsx}, con quince hojas ---entre ellas, la normativa de referencia, el perfil institucional, el inventario de encargados y transferencias, la revisión previa de EIPD y la tabla de retención---, listas desplegables, fórmulas y formato condicional (Anexo~\ref{anx:plantilla_matriz}).
-  \item \textbf{Matriz de escenarios sectoriales}: archivo \path{matriz/Matriz_escenarios_sectoriales.xlsx}, con los quince escenarios de la Sección~\ref{sec:escenarios_sectoriales}, generado desde \path{matriz/escenarios_sectoriales.json}.
-  \item \textbf{Guía de aplicación} (Anexo~\ref{anx:guia_aplicacion}): versión operativa de la metodología, con roles, pasos numerados, entradas y productos, que una universidad puede seguir sin leer el resto de la tesis.
+  \item \textbf{Plantilla reutilizable de matriz de riesgos} (Anexo~\ref{anx:plantilla_matriz}), que se presenta en la Sección~\ref{sec:herramienta_plantilla}.
+  \item \textbf{Matriz de escenarios sectoriales}, con los quince escenarios de la Sección~\ref{sec:escenarios_sectoriales}, que se presenta en la Sección~\ref{sec:herramienta_escenarios}.
+  \item \textbf{Guía de aplicación} (Anexo~\ref{anx:guia_aplicacion}): versión operativa de la metodología, que se presenta en la Sección~\ref{sec:herramienta_guia}.
 \end{enumerate}
 
-La plantilla y la matriz se generan con un programa en JavaScript (\path{scripts/build_matriz.js}) que construye el libro de cálculo, evalúa todas sus fórmulas con un motor de cálculo independiente y reporta los resultados, de modo que las cifras que se trasladen al documento procedan de las fórmulas de la matriz y no de cálculos manuales.
+Los dos primeros productos constituyen la metodología propiamente dicha (OE3) y se desarrollan en esta sección; los tres últimos son sus herramientas de aplicación (OE4) y se presentan en la Sección~\ref{sec:herramientas}.
 
 \subsection{Requisitos de la Metodología}
 \label{sec:requisitos_guia}
@@ -104,7 +104,7 @@ La Tabla~\ref{tab:rnf} presenta los requisitos no funcionales.
 
 
 
-Los requisitos fijan, antes del diseño, el criterio con el que se juzgará si la metodología es adecuada; así, la evaluación de la Sección~\ref{sec:validacion_delphi} no depende de la opinión del autor, sino del cumplimiento verificable de cada requisito.
+Los requisitos fijan, antes del diseño, el criterio con el que se juzga si la metodología está completa; así, los criterios de completitud de la Sección~\ref{sec:completitud} no dependen de la opinión del autor, sino del cumplimiento verificable de cada requisito.
 
 \subsection{Diseño de la Metodología}
 \label{sec:diseno_solucion}
@@ -196,7 +196,7 @@ La metodología se ejecuta en dos secuencias de pasos que aplica la universidad 
     D4 & Registro de actividades de tratamiento (RAT) & RAT preliminar, con el mapa de datos sensibles y la fila del aula virtual & Fila tipo del aula virtual y plantilla \\ \hline
     D5 & Ciclo de vida de los datos & Diagramas de flujo de datos & Diagramas de ejemplo en la guía de aplicación \\ \hline
     D6 & Matriz de requisitos e indicadores & Lista de verificación con criterios S/P/N & Se diseña a partir del análisis comparado (Tabla~\ref{tab:lista_verificacion}) \\ \hline
-    D7 & Instrumentos & Instrumentos validados & Se diseñan y se someten al juicio de expertos \\ \hline
+    D7 & Instrumentos & Instrumentos ajustados a la institución & Se diseñan a partir de los requisitos y de la matriz de trazabilidad \\ \hline
     D8 & Levantamiento de evidencia & Expediente de evidencias & Se describe en la guía de aplicación \\ \hline
     D9 & Calificación y nivel de madurez & Índice de cumplimiento y nivel de madurez & Escala y regla de asignación definidas (Anexo~\ref{anx:madurez}) \\ \hline
     D10 & Análisis de brechas & Matriz de brechas priorizada & Se describe; plantilla de la matriz \\ \hline
@@ -217,7 +217,7 @@ La metodología se ejecuta en dos secuencias de pasos que aplica la universidad 
     \hline
     \textbf{Paso} & \textbf{Objetivo} & \textbf{Producto} & \textbf{En este trabajo} \\
     \hline
-    G1 & Contexto y criterios & Documento de criterios aprobado & Se diseña y se calibra con el panel Delphi \\ \hline
+    G1 & Contexto y criterios & Documento de criterios aprobado & Se diseña a partir de la guía de la SPDP y del análisis comparado \\ \hline
     G2 & Revisión previa de EIPD & Lista de tratamientos con EIPD obligatoria & Lista de supuestos (Anexo~\ref{anx:eipd}) y hoja \textit{EIPD previa} \\ \hline
     G3 & Identificación de escenarios & Catálogo de escenarios activados & Catálogo de quince escenarios con criterios de activación ajustables \\ \hline
     G4 & Análisis (probabilidad e impacto) & Matriz de riesgo inherente & Escalas, agravantes y estimación Delphi calibrada como técnica \\ \hline
@@ -225,7 +225,7 @@ La metodología se ejecuta en dos secuencias de pasos que aplica la universidad 
     G6 & Evaluación de impacto (EIPD) & Informe de EIPD & Plantilla mínima de EIPD (Anexo~\ref{anx:eipd}) \\ \hline
     G7 & Tratamiento del riesgo & Plan de tratamiento & Controles de referencia (Tabla~\ref{tab:plan_tratamiento}) \\ \hline
     G8 & Riesgo residual y aceptación & Matriz residual y actas & Reglas de aceptación RA-1 a RA-6 \\ \hline
-    G9 & Respuesta a vulneraciones & Procedimiento y registro de incidentes & Procedimiento documentado y validado por jueces \\ \hline
+    G9 & Respuesta a vulneraciones & Procedimiento y registro de incidentes & Procedimiento documentado y trazable a los arts.~43 y 46 de la LOPDP \\ \hline
     G10 & Monitoreo y mejora & Tablero de indicadores y bitácora & Indicadores definidos; su aplicación es trabajo futuro \\ \hline
     G11 & Comunicación y archivo de evidencia & Expediente de cumplimiento & Trazabilidad de la matriz (RNF01) y evidencia por fase (RF13) \\ \hline
   \end{tabularx}
@@ -370,7 +370,7 @@ La Tabla~\ref{tab:cobertura_art12} muestra que cada uno de los diecisiete numera
 \end{table}
 \subsubsection{Modelo de estimación del riesgo}
 
-El modelo de estimación respeta las reglas de la guía de la SPDP: cada escenario se analiza por separado para la confidencialidad, la integridad, la disponibilidad y la licitud; la probabilidad se refiere a un lapso anual; cada valor se acompaña de su justificación, y las escalas se tratan como etiquetas ordinales, no como magnitudes que puedan multiplicarse \cite{spdp2026guiav2}. Las escalas que se proponen a continuación constituyen la versión inicial que el panel Delphi revisará y calibrará.
+El modelo de estimación respeta las reglas de la guía de la SPDP: cada escenario se analiza por separado para la confidencialidad, la integridad, la disponibilidad y la licitud; la probabilidad se refiere a un lapso anual; cada valor se acompaña de su justificación, y las escalas se tratan como etiquetas ordinales, no como magnitudes que puedan multiplicarse \cite{spdp2026guiav2}. Las escalas que se proponen a continuación constituyen la versión propuesta, que cada institución ajusta a su contexto en la fase~P.
 
 La Tabla~\ref{tab:escala_probabilidad} define la escala de probabilidad. Cada nivel se asocia con un intervalo de frecuencia anual esperada, lo que obliga a que la estimación tenga un referente verificable y permite contrastarla en el futuro con el registro de incidentes.
 
@@ -456,7 +456,7 @@ El nivel de impacto inicial se ajusta con los criterios agravantes que exige la 
   \fuente{Elaboración propia con base en \cite{spdp2026guiav2,enisa2013severity,spdp2026granescala,lopdp2021}}
 \end{table}
 
-\textbf{Estimación por expertos calibrados.} Cuando la institución no dispone de datos históricos suficientes, la estimación se hace con un panel Delphi de expertos propios o externos (Anexo~\ref{anx:guia_aplicacion}, Sección~\ref{sec:guia_delphi}). Para cumplir la exigencia de la guía de la SPDP de validar las estimaciones \cite{spdp2026guiav2}, los expertos responden una batería de preguntas de calibración con respuesta conocida, expresando su grado de confianza como una probabilidad. La calidad de esas respuestas se mide con el puntaje de Brier \cite{brier1950verification}, definido en la Ecuación~\ref{eq:brier}:
+\textbf{Estimación por expertos calibrados.} Cuando la institución no dispone de datos históricos suficientes, la probabilidad y el impacto los estiman expertos de la propia institución ---o externos que ella convoque--- mediante el método Delphi \cite{okoli2004delphi}, con el formulario de la guía de aplicación (Anexo~\ref{anx:guia_aplicacion}, Sección~\ref{sec:guia_delphi}). Para calibrar esas estimaciones, como admite la guía de la SPDP \cite{spdp2026guiav2}, los expertos responden una batería de preguntas de calibración con respuesta conocida, expresando su grado de confianza como una probabilidad. La calidad de esas respuestas se mide con el puntaje de Brier \cite{brier1950verification}, definido en la Ecuación~\ref{eq:brier}:
 
 \begin{equation}
 \label{eq:brier}
@@ -531,7 +531,7 @@ Los plazos de las reglas RA-2 y RA-3 son parámetros de diseño propuestos por e
 
 \subsubsection{Estructura de la matriz de riesgos}
 
-La matriz de riesgos se implementa como una hoja de cálculo con una fila por escenario y por dimensión (confidencialidad, integridad, disponibilidad o licitud). Sus campos se agrupan en seis bloques, que se resumen en la Tabla~\ref{tab:estructura_matriz}. Hojas adicionales contienen las escalas de probabilidad e impacto, la tabla de decisión, los criterios de aceptación, el catálogo de amenazas, el catálogo de controles referidos a ISO/IEC 27002:2022 \cite{iso27002_2022}, los resultados del panel Delphi, el cálculo del puntaje de Brier y las cinco hojas de la fase~0 y de la revisión previa: \textit{Normativa}, \textit{Perfil institucional}, \textit{Encargados y transferencias} ---con el proveedor, el servicio, los datos, el país, el contrato y la cláusula de protección de datos de cada encargado \cite[art.~41]{rlopdp2023}---, \textit{EIPD previa} y \textit{Retención}.
+La matriz de riesgos se implementa como una hoja de cálculo con una fila por escenario y por dimensión (confidencialidad, integridad, disponibilidad o licitud). Sus campos se agrupan en seis bloques, que se resumen en la Tabla~\ref{tab:estructura_matriz}. Hojas adicionales contienen las escalas de probabilidad e impacto, la tabla de decisión, los criterios de aceptación, el catálogo de amenazas, el catálogo de controles referidos a ISO/IEC 27002:2022 \cite{iso27002_2022}, el registro de las rondas Delphi de estimación, el cálculo del puntaje de Brier y las cinco hojas de la fase~0 y de la revisión previa: \textit{Normativa}, \textit{Perfil institucional}, \textit{Encargados y transferencias} ---con el proveedor, el servicio, los datos, el país, el contrato y la cláusula de protección de datos de cada encargado \cite[art.~41]{rlopdp2023}---, \textit{EIPD previa} y \textit{Retención}.
 
 \begin{table}[htbp]
   \centering
@@ -647,49 +647,8 @@ El procedimiento de respuesta a vulneraciones integra los plazos verificados en 
 \textbf{Caso de filtración publicada.} Cuando los datos extraídos ya se publicaron o se ofrecen a la venta (escenario R-15), el procedimiento se aplica con tres precisiones. Primera, la vulneración se presume de riesgo para los titulares, porque el responsable perdió el control de los datos y su tratamiento por terceros no está autorizado \cite[art.~24]{rlopdp2023}, de modo que la notificación a la SPDP se hace dentro del término de cinco días desde que se tuvo constancia, aunque la investigación técnica no haya terminado. Segunda, la comunicación a los titulares, dentro del término de tres días, debe informar la naturaleza del incidente, las categorías de datos expuestas, las fechas estimadas, las medidas adoptadas y recomendaciones concretas de protección ---cambiar contraseñas, activar la autenticación multifactor, vigilar intentos de suplantación o de fraude, y desconfiar de comunicaciones que usen los datos filtrados--- \cite[art.~46]{lopdp2021}, \cite{spdp2026vulneraciones}; si la comunicación individual exige un esfuerzo desproporcionado, procede una comunicación pública. Tercera, el análisis posterior revisa la minimización: los expedientes que no debían conservarse según la tabla de retención amplían el daño y deben suprimirse. Con esta fase, la metodología cierra su ciclo: lo que se aprende de cada incidente y de cada revisión vuelve a la identificación, y la gestión del riesgo deja de ser un ejercicio puntual para convertirse en un proceso continuo.
 
 
-\subsection{Pruebas Técnicas de la Plantilla}
-\label{sec:pruebas_tecnicas}
-
-Esta sección y la siguiente distinguen dos tipos de evidencia que no deben confundirse. Las \textit{pruebas técnicas} comprueban que la plantilla calcula lo que el diseño dice que debe calcular; la \textit{validación metodológica} comprueba que la metodología es pertinente, clara, suficiente y coherente a juicio de expertos calibrados. La primera es condición necesaria de la segunda, pero no la sustituye.
-
-
-Una metodología que delega sus cálculos en una hoja de cálculo solo es confiable si esas fórmulas son correctas. Por ello, las fórmulas de la plantilla se evaluaron con un motor de cálculo independiente (HyperFormula) en el momento de generar cada archivo: la plantilla y la matriz de escenarios sectoriales contienen 1\,150 fórmulas cada una y ninguna produjo errores en su última generación (25 de noviembre de 2026); las cuatro celdas que emplean la función \texttt{QUARTILE}, que ese motor no implementa, se verificaron con un cálculo equivalente en JavaScript. Además, se diseñaron seis casos de prueba con datos sintéticos para comprobar las reglas de decisión. La Tabla~\ref{tab:pruebas} muestra que todos produjeron el resultado esperado.
-
-\begin{table}[htbp]
-  \centering
-  \caption{Casos de prueba de las reglas de decisión de la plantilla.}
-  \label{tab:pruebas}
-  \scriptsize
-  \renewcommand{\arraystretch}{1.2}
-  \begin{tabularx}{\textwidth}{|c|L|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{3.2cm}|c|}
-    \hline
-    \textbf{Caso} & \textbf{Regla verificada} & \textbf{Entrada} & \textbf{Resultado obtenido} & \textbf{Estado} \\
-    \hline
-    T-01 & Impacto muy alto con probabilidad muy baja no desciende de nivel alto & P = Muy baja; I = Muy alto & Nivel inherente: Alto & Correcto \\
-    \hline
-    T-02 & Probabilidad muy alta con impacto muy bajo no se trata como riesgo alto & P = Muy alta; I = Muy bajo & Nivel inherente: Medio & Correcto \\
-    \hline
-    T-03 & Los agravantes no superan el nivel muy alto & I = Alto; 3 agravantes & Impacto ajustado: Muy alto & Correcto \\
-    \hline
-    T-04 & Una fila incompleta no genera nivel ni errores & Sin probabilidad & Celdas de resultado vacías & Correcto \\
-    \hline
-    T-05 & Riesgo residual alto sin categoría especial no es aceptable & PR = Media; IR = Alto & Nivel residual: Alto; ``No aceptable: tratamiento prioritario'' & Correcto \\
-    \hline
-    T-06 & Impacto residual muy alto exige aprobación reforzada & PR = Muy baja; IR = Muy alto & Nivel residual: Alto; requiere DPD/jurídico y máxima autoridad & Correcto \\
-    \hline
-  \end{tabularx}
-  \raggedright
-  \elaboradopor{Ramón Alejandro Manzaba Castro}
-  \fuente{Ejecución de \texttt{scripts/build\_matriz.js} con los casos de prueba}
-\end{table}
-
-Las pruebas T-01 y T-06 tienen un significado que va más allá de lo técnico: demuestran que la herramienta impide, por construcción, que un daño muy grave para el titular quede oculto detrás de una probabilidad baja, que es la regla de la guía de la SPDP que los modelos basados en la multiplicación de etiquetas no garantizan.
-
-
-Los seis casos de prueba se ejecutaron sobre la versión de la plantilla de octubre de 2026; la generalización de noviembre de 2026, que eliminó las referencias a un proceso institucional específico, modificó únicamente los rótulos, las listas de procesos y los catálogos de amenazas y controles. La versión del 25 de noviembre de 2026 añadió cinco hojas ---\textit{Normativa}, \textit{Perfil institucional}, \textit{Encargados y transferencias}, \textit{EIPD previa} y \textit{Retención}--- con 93 fórmulas nuevas, sin alterar las escalas, la tabla de decisión ni las fórmulas existentes; las 1\,150 fórmulas se evaluaron sin errores.
-
 \subsection{Justificación Técnica}
 
-La selección de los componentes de la metodología responde a seis decisiones. \textbf{Marco de proceso}: se adoptan las etapas de la guía de la SPDP, alineadas con ISO/IEC 27005:2022, porque la guía es la referencia normativa vigente en Ecuador y su capítulo~I es de cumplimiento obligatorio \cite{spdp2025guia,spdp2026guiav2}; se descartó adoptar un marco extranjero completo, como el de la AEPD o el NIST Privacy Framework, porque ninguno responde a la LOPDP \cite{aepd2021riesgo,nist2020privacy}. \textbf{Enfoque centrado en el titular}: a diferencia de los modelos aplicados en el sector público y educativo ecuatoriano, centrados en activos \cite{patino2018ict,lopezvasco2025iso}, la escala de impacto principal se refiere al daño al titular, como respalda la literatura sobre categorías de daño a la privacidad \cite{wairimu2025harm}. \textbf{Escenarios activados por evidencia}: los escenarios se activan por carencias verificables en la propia institución y no por la intuición del analista. \textbf{Buenas prácticas comparadas}: los elementos que la LOPDP no detalla ---la lista de supuestos de evaluación de impacto, la consulta previa, el registro de actividades o la escala de madurez--- se toman de marcos que ya los aplican, sin exigir una reforma legal. \textbf{Estimación ordinal calibrada}: los modelos cuantitativos como FAIR requieren datos de frecuencia y pérdidas que una universidad rara vez posee \cite{wang2020fair}; por ello se opta por escalas ordinales ancladas en frecuencias anuales, estimadas mediante un panel Delphi y validadas con el puntaje de Brier, opción que la guía de la SPDP admite cuando se documenta la justificación de cada valor \cite{spdp2026guiav2}. \textbf{Herramienta de soporte}: la matriz se implementa en una hoja de cálculo compatible con Microsoft Excel y LibreOffice Calc, lo que reduce el costo de adopción y cumple los requisitos RNF02, RNF05 y RNF07.
+La selección de los componentes de la metodología responde a seis decisiones. \textbf{Marco de proceso}: se adoptan las etapas de la guía de la SPDP, alineadas con ISO/IEC 27005:2022, porque la guía es la referencia normativa vigente en Ecuador y su capítulo~I es de cumplimiento obligatorio \cite{spdp2025guia,spdp2026guiav2}; se descartó adoptar un marco extranjero completo, como el de la AEPD o el NIST Privacy Framework, porque ninguno responde a la LOPDP \cite{aepd2021riesgo,nist2020privacy}. \textbf{Enfoque centrado en el titular}: a diferencia de los modelos aplicados en el sector público y educativo ecuatoriano, centrados en activos \cite{patino2018ict,lopezvasco2025iso}, la escala de impacto principal se refiere al daño al titular, como respalda la literatura sobre categorías de daño a la privacidad \cite{wairimu2025harm}. \textbf{Escenarios activados por evidencia}: los escenarios se activan por carencias verificables en la propia institución y no por la intuición del analista. \textbf{Buenas prácticas comparadas}: los elementos que la LOPDP no detalla ---la lista de supuestos de evaluación de impacto, la consulta previa, el registro de actividades o la escala de madurez--- se toman de marcos que ya los aplican, sin exigir una reforma legal. \textbf{Estimación ordinal calibrada}: los modelos cuantitativos como FAIR requieren datos de frecuencia y pérdidas que una universidad rara vez posee \cite{wang2020fair}; por ello se opta por escalas ordinales ancladas en frecuencias anuales, estimadas por expertos de la institución mediante el método Delphi y calibradas con el puntaje de Brier, opción que la guía de la SPDP admite cuando se documenta la justificación de cada valor \cite{spdp2026guiav2}. \textbf{Herramienta de soporte}: la matriz se implementa en una hoja de cálculo compatible con Microsoft Excel y LibreOffice Calc, lo que reduce el costo de adopción y cumple los requisitos RNF02, RNF05 y RNF07.
 
-Podría objetarse que una metodología construida con fuentes documentales y validada por expertos, y no aplicada a una institución real, carece de prueba de utilidad. La objeción se responde en dos niveles. En el plano del diseño, la metodología no se apoya en supuestos sobre una institución, sino en las obligaciones de la LOPDP y en soluciones que otros marcos ya aplican, con escenarios trazables a la ley; por eso es aplicable a cualquier universidad que reproduzca la fase~0 con sus propios datos. En el plano de la evidencia, el trabajo no afirma que la metodología haya reducido el riesgo de ninguna institución, sino que está completamente especificada, que su herramienta es correcta y que expertos calibrados la juzgan válida según criterios explícitos. En conclusión, la propuesta convierte el análisis comparado en una herramienta de gestión que cualquier universidad puede adoptar, y declara con precisión qué parte de su validez está demostrada y qué parte depende de la evaluación del panel.
+Podría objetarse que una metodología construida con fuentes documentales, y no aplicada a una institución real, carece de prueba de utilidad. La objeción se responde en dos niveles. En el plano del diseño, la metodología no se apoya en supuestos sobre una institución, sino en las obligaciones de la LOPDP y en soluciones que otros marcos ya aplican, con escenarios trazables a la ley; por eso es aplicable a cualquier universidad que reproduzca la fase~0 con sus propios datos. En el plano de la evidencia, el trabajo no afirma que la metodología haya reducido el riesgo de ninguna institución, sino que está completamente especificada y que su herramienta calcula lo que el diseño establece (Sección~\ref{sec:herramientas}); su evaluación externa y su aplicación piloto quedan como trabajos futuros. En conclusión, la propuesta convierte el análisis comparado en una metodología completamente especificada, su herramienta es correcta y queda disponible para que cualquier universidad la adopte.
